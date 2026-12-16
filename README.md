@@ -2,7 +2,7 @@
 <img width="177" height="177" alt="Screenshot 2026-01-04 200018" src="https://github.com/user-attachments/assets/78b6d5c2-c088-4395-82bf-7d275e067118" />
 
 #  Antimedics  — AI Pharmacy Management System
-LiveDemo -:https://medi-cude-frotend.vercel.app/
+Live Demo: https://antimedics.vercel.app/
 
 **Antimedics** is a modern, responsive web application designed to streamline pharmacy operations. It provides a clean dashboard for managing inventory, tracking finances (FinTrack), and utilizing AI for automated invoice parsing.
 

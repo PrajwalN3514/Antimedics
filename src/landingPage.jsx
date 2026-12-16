@@ -542,15 +542,15 @@ const AntimedicsLanding = () => {
             <div>
               <h4 className="text-white font-semibold mb-4">Contact</h4>
               <div className="space-y-3">
-                <a href="tel:+1234567890" className="flex items-center gap-2 hover:text-teal-400 transition-colors">
+                <a href="tel:+919902860026" className="flex items-center gap-2 hover:text-teal-400 transition-colors">
                   <Phone className="w-4 h-4" />
-                  <span>+91 63602 11440</span>
+                  <span>+91 99028 60026</span>
                 </a>
-                <a href="https://www.linkedin.com/in/lalitkumar-choudhary-90b012321/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-teal-400 transition-colors">
+                <a href="https://www.linkedin.com/in/prajwal-nekar-52b991322" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-teal-400 transition-colors">
                   <Linkedin className="w-4 h-4" />
                   <span>LinkedIn</span>
                 </a>
-                <a href="https://github.com/lalitkumar100" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-teal-400 transition-colors">
+                <a href="https://github.com/PrajwalN3514" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-teal-400 transition-colors">
                   <Github className="w-4 h-4" />
                   <span>GitHub</span>
                 </a>
